@@ -60,6 +60,7 @@ An app for saving and viewing schedules by date and time.
 - Store the schedule in an SQLite database or on a server
   - Drift
   - Provider
+  - Firestore
 - Tap a date to view the events for that specific date
   - Sort by start time (if equal, sort by end time)
   - Mark dates with a dot
@@ -77,6 +78,7 @@ An app for saving and viewing schedules by date and time.
 - 일정을 SQLite 데이터베이스에 저장하거나 서버에 저장
   - Drift
   - Provider
+  - Firestore
 - 달력의 날짜를 눌러서 특정 날짜의 일정을 조회
   - 시작 시간순(같으면 종료 시간순)으로 정렬
   - 일정이 있는 날짜에 점 표시
