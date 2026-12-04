@@ -13,7 +13,7 @@ class ScheduleModel {
     required this.content,
   });
 
-  // JSON으로부터 모델을 만들어내는 생성자
+  // Firestore 문서(Map) -> ScheduleModel 변환
   ScheduleModel.fromJson({
     required Map<String, dynamic> json,
   }) : id = json['id'],
@@ -22,7 +22,7 @@ class ScheduleModel {
       endTime = json['endTime'],
       content = json['content'];
 
-  // 모델을 다시 JSON으로 변환
+  // ScheduleModel -> Firestore 문서(Map) 변환
   Map<String, dynamic> toJson() {
     return {
       'id': id,
