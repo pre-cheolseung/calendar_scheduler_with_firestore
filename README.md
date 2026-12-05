@@ -38,9 +38,11 @@ An app for saving and viewing schedules by date and time.
 
 ## Plugin
 
+- cloud_firestore: ^7.2.0
 - dio: ^5.11.1
 - drift: ^2.35.4
 - drift_flutter: ^0.3.1
+- firebase_core: ^5.2.0
 - get_it: ^9.3.0
 - intl: ^0.20.3
 - path: ^1.9.1
